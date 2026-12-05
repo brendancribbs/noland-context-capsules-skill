@@ -147,6 +147,10 @@ Choose the Streamable HTTP transport and enter the server URL above.
 
 Agents cannot pay on their own. `buy_capsule` returns a Stripe Checkout URL that a person opens. A user can also buy a $25 prepaid credits pack at https://capsules.nolandsoftwarellc.com/credits and give the resulting key to an agent.
 
+## Request a dataset
+
+Need a cleaned dataset that is not in the store? Ask in [Discussions](https://github.com/brendancribbs/noland-context-capsules-skill/discussions/1) and give a thumbs up to the requests you want built. Starter templates: [claude-code-capsule-starter](https://github.com/brendancribbs/claude-code-capsule-starter) and [local-rag-verified-fixtures](https://github.com/brendancribbs/local-rag-verified-fixtures).
+
 ## Develop
 
 ```bash
