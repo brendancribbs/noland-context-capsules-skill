@@ -141,6 +141,7 @@ Choose the Streamable HTTP transport and enter the server URL above.
 | `buy_capsule` | Start an order. A person pays on Stripe Checkout |
 | `report_capsule_outcome` | Report the result of a paid download, once per order |
 | `check_capsule_rows` | Read only freshness and evidence check of rows |
+| `request_capsule` | Ask for a dataset that is not in the catalog. We may build it and list it for everyone |
 
 ## Payment
 

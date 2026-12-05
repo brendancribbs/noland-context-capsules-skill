@@ -28,7 +28,7 @@ If neither MCP nor HTTP access is available, tell the user and stop. Do not gues
 
 ## MCP tools
 
-These five tools are listed by the server's `tools/list`:
+These six tools are listed by the server's `tools/list`:
 
 | Tool | Use it to |
 | --- | --- |
@@ -37,6 +37,7 @@ These five tools are listed by the server's `tools/list`:
 | `buy_capsule` | Create an order for a paid capsule by `id`. Returns a Stripe Checkout URL for the user to open. |
 | `report_capsule_outcome` | After a paid download, report once: `order_id`, `download_token`, `checksum_matched`, `schema_valid`, `useful_for_task`, optional `stale_or_error_note`. |
 | `check_capsule_rows` | Read only check of published rows or your own copies against freshness rules (`max_age_days`, `required_fields`, `require_value_compared`). |
+| `request_capsule` | If search finds nothing that fits, describe a dataset we may build. Required: `topic`, `description`. Optional: `fields`, `coverage`, `freshness`, `intended_use`, `max_price`, `contact`. Returns a `request_id`. No exclusive builds; anything built is sold in the store. Do not include secrets or personal data. Limited to 5 requests per hour. |
 
 Without an MCP client you can still call the server with one JSON-RPC message per request:
 
