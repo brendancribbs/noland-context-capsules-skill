@@ -81,21 +81,28 @@ Or add only the server to `~/.gemini/settings.json`:
 
 ### Cline
 
-Add to `cline_mcp_settings.json` (MCP Servers, then Configure MCP Servers):
+CLI (writes `~/.cline/data/settings/cline_mcp_settings.json`):
+
+```bash
+cline mcp add noland-context-capsules --transport streamable-http https://capsules.nolandsoftwarellc.com/mcp --yes
+```
+
+Or add this block in the Cline MCP settings JSON:
 
 ```json
 {
   "mcpServers": {
     "noland-context-capsules": {
-      "url": "https://capsules.nolandsoftwarellc.com/mcp",
       "type": "streamableHttp",
-      "disabled": false
+      "url": "https://capsules.nolandsoftwarellc.com/mcp",
+      "disabled": false,
+      "autoApprove": []
     }
   }
 }
 ```
 
-Cline can also set this up from [llms-install.md](llms-install.md).
+See [llms-install.md](llms-install.md) for the full Cline setup and verify steps.
 
 ## Try it in 30 seconds, no account
 
