@@ -5,6 +5,7 @@ This repo has no application code. It ships an agent skill, a Gemini CLI extensi
 ## Layout
 - `skills/noland-context-capsules/SKILL.md`: the skill. Frontmatter needs `name` and `description`.
 - `gemini-extension.json` and `GEMINI.md`: Gemini CLI extension. The manifest stays in the repo root.
+- `.mcp.json`: project scoped MCP config (Claude Code, and auto detected by cursor.directory).
 - `README.md`, `llms-install.md`: install docs for each client.
 - `tests/`: standard library unit tests. Offline by default; `CAPSULES_LIVE=1` adds live checks.
 - `.github/workflows/ci.yml`: runs the tests on every push and pull request.

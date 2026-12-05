@@ -2,6 +2,13 @@
 name: noland-context-capsules
 description: Find, preview and download dated, checksummed reference datasets (Noland Context Capsules) through a hosted MCP server or REST API. Use when a task needs current LLM and cloud GPU pricing, browser or web platform support tables, or other verified reference data packs, and you want sourced rows with verification status instead of scraping web pages. Includes free sample capsules that need no account or payment.
 license: MIT
+version: 1.0.0
+metadata:
+  openclaw:
+    homepage: https://capsules.nolandsoftwarellc.com
+    requires:
+      bins:
+        - curl
 ---
 
 # Noland Context Capsules
