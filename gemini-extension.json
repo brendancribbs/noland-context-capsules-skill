@@ -1,0 +1,11 @@
+{
+  "name": "noland-context-capsules",
+  "version": "1.0.0",
+  "description": "Search, preview and download dated, checksummed reference datasets (LLM and GPU pricing, browser support and more) for AI agents. Hosted MCP server plus an agent skill. Free samples need no account.",
+  "mcpServers": {
+    "noland-context-capsules": {
+      "httpUrl": "https://capsules.nolandsoftwarellc.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
